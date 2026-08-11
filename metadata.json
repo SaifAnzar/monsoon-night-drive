@@ -1,0 +1,6 @@
+{
+  "name": "Monsoon Night Drive",
+  "description": "An immersive, cinematic atmospheric monsoon night drive through India with ambient sounds and music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
